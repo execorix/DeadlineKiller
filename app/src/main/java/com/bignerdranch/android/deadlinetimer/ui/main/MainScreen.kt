@@ -109,7 +109,7 @@ fun MainScreen(
     var newCategoryInput by remember { mutableStateOf("") }
     var categoryToDelete by remember { mutableStateOf<String?>(null) }
     var showDeleteDeadlinesDialog by remember { mutableStateOf(false) }
-    
+
     Scaffold(
         containerColor = BackgroundDark,
         topBar = {
@@ -292,7 +292,6 @@ fun MainScreen(
 
             Spacer(modifier = Modifier.height(8.dp))
 
-            // Список элементов
             if (deadlines.isEmpty()) {
                 Box(
                     modifier = Modifier.fillMaxSize(),

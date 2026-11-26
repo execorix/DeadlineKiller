@@ -4,9 +4,6 @@ import androidx.room.Entity
 import androidx.room.PrimaryKey
 
 @Entity(tableName = "deadlines")
-
-
-
 data class Deadline(
     @PrimaryKey(autoGenerate = true) val id: Int = 0,
     val title: String,

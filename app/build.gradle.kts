@@ -4,8 +4,9 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     id("kotlin-kapt")
     alias(libs.plugins.hiltAndroid)
-    alias(libs.plugins.kotlinKsp)
 }
+
+
 
 android {
     namespace = "com.bignerdranch.android.deadlinetimer"
